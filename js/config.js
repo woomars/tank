@@ -42,6 +42,6 @@ export const MAX_SLOPE_DEG = 30;
 
 export const ACCEL = 6;              // m/s^2, 궤도 속도가 레버 목표로 가속
 export const BACK_MAX = 6;           // m/s, 후진 최대
-export const TRACK_W = 2.6;          // m, 궤도 간격 (차체 선회 = 속도차 / TRACK_W)
+export const TRACK_W = 5.2;          // m, 선회 계수 (차체 선회 = 속도차 / TRACK_W; 속도 2배 뒤 선회 1/2)
 export const CLIMB_SLOPE_DEG = 15;   // 이 경사 초과 오르막부터 감속
 export const FOREST_SPEED_K = 0.6;   // 숲 타일 속도 배율

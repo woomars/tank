@@ -1,0 +1,31 @@
+MIT License
+
+Copyright (c) 2026 woomars
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+적용 범위
+
+위 MIT 라이선스는 이 프로젝트에서 직접 작성한 코드와 직접 만든 그림(코드로 그린 전차·지형·조준경·화면과 아이콘)에만 적용됩니다. 소리는 파일 없이 코드(Web Audio)로 합성하므로 이 코드에 포함됩니다. vendor/ 폴더의 외부 라이브러리 — Three.js, PeerJS(안에 묶인 webrtc-adapter·sdp·eventemitter3·peerjs-js-binarypack 포함), qrcode-generator — 는 이 라이선스가 아니라 각자의 라이선스(MIT, webrtc-adapter는 BSD-3-Clause)를 따르며, 저작권 표시와 전문은 vendor/LICENSES.md에 있습니다.
+
+Scope
+
+The MIT License above applies only to the code written for this project and to the artwork made for it (the tanks, terrain, gunsight, screens and icons drawn in code). Sounds are synthesized in code (Web Audio) with no audio files, so they are part of that code. The third-party libraries in vendor/ — Three.js, PeerJS (with its bundled webrtc-adapter, sdp, eventemitter3 and peerjs-js-binarypack) and qrcode-generator — are not covered by this license; they remain under their own licenses (MIT; BSD-3-Clause for webrtc-adapter), with copyright notices and full texts in vendor/LICENSES.md.

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>탱크</title>
+<meta name="apple-mobile-web-app-title" content="탱크">
+<meta name="application-name" content="탱크">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="style.css">
+<script src="https://woomars.github.io/count.js" async></script>
+<script id="ios-js" src="https://woomars.github.io/ios.js" data-game="tank" data-landscape="required" async></script>
+<script src="vendor/peerjs.min.js" defer></script>
+<script src="vendor/qrcode.js" defer></script>
+</head>
+<body>
+<div id="app"></div>
+<script type="module">
+// 주소 인자: lang=ko|en|ja room=1234(QR 참가) dev=1(window.__tank 훅)
+import { startApp } from './js/app.js';
+
+// 원격 count.js·ios.js 는 async 라 첫 화면을 막지 않는다. ios.js 가 늦게 오면 신고 버튼을 위해 시작 화면을 다시 그림.
+const app = startApp(document.getElementById('app'));
+if (!window.WoomarsIOS) document.getElementById('ios-js').addEventListener('load', () => app.refreshStart());
+if (new URLSearchParams(location.search).get('dev') === '1') window.__tank = { ready: true, app };
+</script>
+</body>
+</html>

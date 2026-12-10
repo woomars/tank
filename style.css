@@ -14,10 +14,11 @@ html, body { margin: 0; height: 100%; background: #10140f; color: #e8eadc; overf
 .note { color: #aab09c; font-size: 12px; flex: 1; }
 .label { color: #aab09c; font-size: 12px; }
 
-/* 시작: 가로 전용(왼쪽 제목 + 오른쪽 메뉴). 세로 터치 폰은 아래 안내가 덮는다 */
+/* 시작: 가로는 왼쪽 제목 + 오른쪽 메뉴, 세로는 위아래 */
 .start { display: flex; flex-direction: row-reverse; align-items: center; justify-content: center; gap: 40px; flex-wrap: wrap;
   background: radial-gradient(ellipse at 30% 70%, #2a3a22 0%, #10140f 70%); }
 .start .brand { text-align: center; }
+@media (orientation: portrait) { .start { flex-direction: column-reverse; flex-wrap: nowrap; gap: 28px; } }
 .start .title { margin: 0; font-size: 64px; letter-spacing: 4px; color: #d9e6b8; text-shadow: 0 3px 0 #2c3a1c, 0 0 18px rgba(143,178,90,0.4); }
 .start .sub { color: #aab09c; font-size: 14px; margin-top: 4px; }
 .start .menu { display: flex; flex-direction: column; gap: 8px; width: 240px; max-width: 80vw; }
